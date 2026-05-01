@@ -1,0 +1,472 @@
+Seat No.: ________ Enrolment No.___________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE - SEMESTER–VI (NEW) EXAMINATION – SUMMER 2022
+S ubject Code:3160707 Date:10/06/2022
+Subject Name:Advanced Java Programming
+Time:10:30 AM TO 01:00 PM Total Marks: 70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+Q.1 (a) What do you mean by MVC architecture? Explain its role in modern 03
+applications with its advantages.
+(b) What is Servlet? Explain the life cycle methods of it. 04
+(c) Explain the use of PreparedStatement with appropriate example. 07
+Q.2 (a) Compare Socket with ServerSocket. 03
+(b) Compare the types of JDBC drivers? 04
+(c) Explain JSP inbuilt objects with their use in application. 07
+OR
+(c) Write a java program where client sends a string as a message and sever counts 07
+the characters in the received message from client. Server sends this value back
+to the client. Server should be able to serve multiple clients simultaneously.
+Q.3 (a) What is a session? List out various session management techniques. 03
+(b) Explain the purpose of RequestDispatcher using the methods forward () and 04
+include ().
+(c) What are cookies? Demonstrate the use of cookies in servlet. 07
+OR
+Q.3 (a) Which action tags are used to access the JavaBeans from a JSP page? 03
+(b) What is Expression Language EL in JSP explain with suitable example 04
+program?
+(c) What is session? Demonstrate the use of Session in JSP. 07
+Q.4 (a) What is JSF? List and explain its features. 03
+(b) What is JSTL? Explain the core tags of the SQL tag library. 04
+(c) Discuss various stages of JSP life cycle. 07
+OR
+Q.4 (a) What is a custom tag? Explain the life cycle of tag handler. 03
+(b) What is filter? Explain the configuration of filter using deployment descriptor. 04
+(c) Discuss JSF life cycle phases. 07
+Q.5 (a) What is hibernate? What are the benefits of using it? 03
+(b) What is HQL? How does it different from SQL? List its advantages. 04
+(c) Explain the Spring Web MVC framework controllers 07
+OR
+Q.5 (a) What are the different bean scopes in spring? 03
+(b) What is Spring Bean? How can you create bean in Spring boot? 04
+(c) What is OR mapping? Explain the components of hibernate.cfg.xml file. 07
+*************
+1
+Seat No.: ________ Enrolment No.___________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE - SEMESTER–VI (NEW) EXAMINATION – SUMMER 2023
+S ubject Code:3160707 Date:14-07-2023
+Subject Name:Advanced Java Programming
+Time:10:30 AM TO 01:00 PM Total Marks:70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+Q.1 (a) Demonstrate the use of ResultSetMetadata. 03
+(b) Implement the client server program using UDP Sockets. Client will request to 04
+download the file from server and server will send it to client.
+(c) What do you mean by session tracking? Discuss different session tracking 07
+t echniques.
+Q.2 (a) Compare ServerSocket with Socket. 03
+(b) Differentiate ServletConfig and ServletContext. 04
+(c) Demonstrate the use of ServletRequestDispacher and its methods include and 07
+forward.
+OR
+(c) Demonstrate the use of JSP action tags include and forward. 07
+Q.3 (a) Write a code snippet to show the use of PreparedStatement. 03
+(b) What is filter? How will you configure filter using deployment descriptor? 04
+(c) Develop a web application as following to demonstrate the use of <jsp:useBean>. 07
+1) Create a Java Bean named Student with attributes name and age.
+2) Create a web page to set the properties of Student using <jsp:useBean>.
+3) Create a web page to display the properties of Student using <jsp:useBean>.
+OR
+Q.3 (a) What is FilterConfig? How will you use it? 03
+(b) Write a code snippet to explain the use of CallableStatement. 04
+(c) Develop a web application as following using JSP. 07
+1) Create a web page (HTML) to submit the registration detail (Name, email and
+contact number) of user to jsp page.
+2) Create a jsp page to enter the registration detail in the table of database.
+3) Create a jsp page to display the list of all registered users.
+Q.4 (a) What is EL? Write a code snippet to show the use of method expressions in JSP page. 03
+(b) Create a custom tag to print current date and time in JSP page. 04
+(c) Discuss JSF request processing life cycle. 07
+OR
+Q.4 (a) Write a code snippet to show the use of JSF action event. 03
+(b) Create a JSF custom convertor and use it in JSP page. 04
+(c) Discuss the tags of JSTL SQL tag library. 07
+Q.5 (a) Explain the role of IoC container in Spring. 03
+(b) Explain AOP concepts of Spring. 04
+(c) Discuss Hibernate architecture in detail. 07
+OR
+Q.5 (a) What is Hibernate? What are the features of it? 03
+(b) Explain OR mapping using hibernate mapping file. 04
+(c) Discuss Spring framework architecture in detail. 07
+1
+Enrolment No./Seat No_____________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE - SEMESTER–VI (NEW) EXAMINATION – SUMMER 2024
+S ubject Code:3160707 Date:24-05-2024
+Subject Name:Advanced Java Programming
+Time:10:30 AM TO 01:00 PM Total Marks:70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+MARKS
+Q.1 (a) Explain URL and URLConnection class with example. 03
+(b) Explain Statement and PreparedStatement with example. 04
+(c) What is Request Dispatcher? What is the difference between Request 07
+dispatcher’s forward() and include() method? Explain it in detail with program.
+Q.2 (a) What is Deployment descriptor (web.xml) in servlet? Explain with code. 03
+(b) What is JDBC? Explain the types of JDBC drivers. 04
+(c) Write a client-server program using TCP/UDP sockets to echo the message send 07
+by the client.
+OR
+(c) Write a TCP program in which client sends string from its standard input to the 07
+server. The server reads the string, converts the string into upper case and sends
+back to client
+Q.3 (a) Explain difference between ServletConfig and ServletContext object 03
+(b) Explain JSP life cycle phases. 04
+(c) What is CallableStatement? Explain how to use it to call a stored procedure with 07
+proper example.
+OR
+Q.3 (a) Compare JSP and Servlet. 03
+(b) Explain Servlet Life Cycle with example and demonstrate every state in detail. 04
+(c) Write a Login servlet. Take input username and password from html file 07
+login.html and authenticate the user. Write the web.xml.
+Q.4 (a) Explain any three JSTL Core tags. 03
+(b) What is Filter? Explain Filter API. 04
+(c) What is session? List and explain different ways to manage the session. 07
+OR
+Q.4 (a) What is difference between include directive and jsp:include action tag? 03
+(b) What is HQL? Write difference between HQL and SQL. 04
+(c) Draw the JSF request processing life cycle and briefly give the function of each 07
+phase.
+Q.5 (a) What is ORM? Explain object/relational mappings in hibernate. 03
+(b) What is the JSF facelets? Explain any two facelets tags. 04
+(c) Explain architecture of Spring MVC Framework. 07
+OR
+Q.5 (a) What is Dependency Injection? 03
+(b) List the JSF validation tags and explain any two. 04
+(c) Explain Hibernate architecture in detail. 07
+**********************
+1
+Enrolment No./Seat No_______________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE - SEMESTER–VI EXAMINATION – SUMMER 2025
+S ubject Code: 3160707 Date: 30-05-2025
+Subject Name: Advanced Java Programming
+Time: 10:30 AM TO 01:00 PM Total Marks:70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+MARKS
+Q.1 (a) Discuss the use of execute (), executeUpdate () and executeQuery () methods. 03
+(b) Explain the following classes with their use. 04
+I) URLConnection class II) DatagramSocket class
+III) DatagramPacket class IV) ServerSocket class
+(c) Design a form to input details of an employee and submit the data to a servlet. Write 07
+code for servlet that will save the entered details as a new record in database table
+Employee with fields (EmpId, EName, Email, Age).
+Q.2 (a) Compare JSP and Servlet. 03
+(b) Explain various Session tracking mechanisms in servlet with example. 04
+(c) What is JDBC? List the different types of JDBC drivers. Compare the various driver 07
+types for their advantages and disadvantages.
+OR
+(c) What is filter? What is its use? List different filter interfaces with their important 07
+methods.
+Q.3 (a) What is Servlet? List and explain various stages of Servlet life cycle. 03
+(b) List JSP implicit objects and explain any two in detail. 04
+(c) Explain JSP page directives with example. 07
+OR
+Q.3 (a) Explain the usage of InetAddress class. 03
+(b) Explain JSP life cycle phases. 04
+(c) List and Explain JSP Action Tags with example. 07
+Q.4 (a) What is the JSF facelets? Explain any two facelets tags. 03
+(b) Briefly explain JSF Converter tags? 04
+(c) What is Hibernate? List Advantages of Hibernate over JDBC 07
+OR
+Q.4 (a) Write a servlet that redirect requests alternatively to JSP pages named odd and even 03
+(b) What is HQL? Write difference between HQL and SQL. 04
+(c) What is JSF tag library? Explain any four-html tag. 07
+Q.5 (a) What is Request Dispatcher? What is the difference between Request dispatcher’s 03
+forward () and include () method?
+(b) Briefly explain spring bean life cycle. 04
+(c) What is MVC architecture? Explain Spring architecture with neat sketch. 07
+OR
+Q.5 (a) What is difference between statement and prepared statement interface. 03
+(b) Draw and explain the architecture of Hibernate. 04
+(c) What is ORM? Explain object/relational mappings in hibernate. 07
+*********************
+1
+Seat No.: ________ Enrolment No.___________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE - SEMESTER– VI (NEW) EXAMINATION – WINTER 2021
+S ubject Code:3160707 Date:04/12/2021
+Subject Name:Advanced Java Programming
+Time:10:30 AM TO 01:00 PM Total Marks: 70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+MARKS
+Q.1 (a) Explain the usage of InetAddress class. 03
+(b) Explain the use of PreparedStatement and CallableStatement with example. 04
+(c) Explain JSP page directives with example. 07
+Q.2 (a) Differentiate HTTP Get and Post methods. 03
+(b) Explain any four implicit objects of JSP. 04
+(c) Write a program in which client sends string from its standard input to the 07
+server. The server reads the string, converts the string into upper case and
+sends back to client. Use connection-oriented communication.
+OR
+(c) Write a JDBC program for banking application in which consider bank table with 07
+attributes AccountNo, CustomerName, Phone and Address, and perform
+followings:
+1. Insert two records using prepared statement.
+2. Display all the records.
+Q.3 (a) Discuss the use of execute(), executeUpdate() and executeQuery() methods. 03
+(b) Differentiate ServletConfig and ServletContext objects. 04
+(c) Write a servlet code which reads the student details from web page and stores 07
+it in database.
+OR
+Q.3 (a) What is Filter? List the applications of filter. 03
+(b) Discuss Servlet life cycle methods. Explain role of web container. 04
+(c) What is Request Dispatcher? What is the difference between 07
+RequestDispatcher’s forward() and include() method? Explain it in detail
+with program.
+Q.4 (a) What is difference between include directive and jsp:include action tag? 03
+(b) Explain any four JSTL core tags. 04
+(c) Explain the JSF request processing life cycle. 07
+OR
+Q.4 (a) What is the JSF facelets? Explain any two facelets tags. 03
+(b) List the JSF standard converter tags and explain any three in detail. 04
+(c) Write a JSP application for login module with reset password feature using 07
+database connectivity.
+Q.5 (a) What is dependency injection? Explain in detail. 03
+(b) What is HQL? Write difference between HQL and SQL. 04
+(c) Explain Hibernate Architecture. 07
+1/2
+OR
+Q.5 (a) Explain the features of Spring web MVC. 03
+(b) What is ORM? Explain object/relational mappings in hibernate. 04
+(c) Explain architecture of Spring MVC Framework. 07
+*************
+2/2
+Seat No.: ________ Enrolment No.___________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE - SEMESTER–VI(NEW) EXAMINATION – WINTER 2022
+S ubject Code:3160707 Date:17-12-2022
+Subject Name:Advanced Java Programming
+Time:02:30 PM TO 05:00 PM Total Marks:70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+Q.1 (a) 1) How do you get the IP address of a machine from its hostname? 03
+2) List out the important methods of HttpServletResponse.
+3) What are the attributes for the JSP page directive?
+(b) 1) What is the function of a SessionFactory object? How will you obtain 04
+such an object?
+2) How can you apply JSF Input Validation using input validators?
+(c) What do you mean by session tracking? What are the session tracking 07
+techniques? Demonstrate any of them.
+Q.2 (a) What are the differences between a TCP socket and UDP socket? How are 03
+they created in Java?
+(b) Differentiate ServletConfig and ServletContext. 04
+(c) What is connection URL? How do you make a database connection? Explain 07
+various ways to make the database connection using JDBC code snippets.
+OR
+(c) What is JDBC driver? Explain its role and compare various JDBC drivers. 07
+Q.3 (a) What is the use of PreparedStatement? How will you use it? 03
+(b) What is filter? How will you configure filter using deployment descriptor? 04
+(c) What are the directive tags of JSP? Write a JSP page to demonstrate the use 07
+of them.
+OR
+Q.3 (a) What is the use of CallableStatement? How will you use it? 03
+(b) What is FilterConfig? How will you use it? 04
+(c) What are the implicit objects of JSP? Write a JSP page to demonstrate the use 07
+them.
+Q.4 (a) What is EL? Write a code snippet to show the use of method expressions in 03
+JSF page.
+(b) How will you use <h:commandButton> and <h:dataTable>? 04
+(c) Develop a web application as following to demonstrate the use of 07
+<jsp:useBean>.
+ Create a Java Bean named Employee with attributes name and age.
+ Create a web page to set the properties of Employee using
+<jsp:useBean>.
+ Create a web page to display the properties of Employee using
+<jsp:useBean>.
+OR
+Q.4 (a) What is JSTL? Write a code snippet to show the use of flow control tags. 03
+(b) Write a code snippet to show the use of JSF action event. 04
+1
+(c) Develop a web application as following to demonstrate the use of JSTL SQL 07
+tag library.
+ Create a web page to store the registration detail (Name, email and
+contact number) of user in the database.
+ Create a web page for user to update registration detail in the database.
+ Create a web page to display the list of all registered users.
+Q.5 (a) What is Spring AOP? What are Join points and Point cuts? 03
+(b) What is dependency Injection? What is the role IoC container in Spring? 04
+(c) What are the different Hibernate interfaces? Explain their role in brief. 07
+OR
+Q.5 (a) What is Hibernate? What are the features of it? 03
+(b) What is OR mapping? How will you configure hibernate mapping file to map 04
+a table and its columns from a given database?
+(c) What are the advantages of Spring MVC? Explain the flow of Spring Web 07
+MVC.
+*************
+2
+Seat No.: ________ Enrolment No.___________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE - SEMESTER–VI (NEW) EXAMINATION – WINTER 2023
+S ubject Code:3160707 Date:13-12-2023
+Subject Name: Advanced Java Programming
+Time:02:30 PM TO 05:00 PM Total Marks:70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+Q.1 (a) Explain the usage of Socket class with example. 03
+(b) Differentiate Statement and PreparedStatement. 04
+(c) Explain JSP Action tags with example. 07
+Q.2 (a) What is HTTP? Explain any two HTTP request methods in detail. 03
+(b) Explain scripting elements of JSP. 04
+(c) Write a program in which client sends string from its standard input to the server. 07
+The server reads the string, finds number of words, characters and digits of received
+string and sends result back to client. Use connection-oriented communication.
+OR
+(c) Write a JDBC Program for Employee Management application in which Consider 07
+Employee table with attributes Emp_ID, EmpName, Phone and Address, and
+perform followings:
+i) Insert multiple records using prepared statement.
+ii) Display all the records in reverse order.
+Q.3 (a) Discuss the use of CallableStatement. 03
+(b) Differentiate attributes and parameters of servlet. 04
+(c) Write a servlet code for login application using database connectivity. 07
+OR
+Q.3 (a) Explain the lifecycle of filter. 03
+(b) Compare JSP with Servlet. 04
+(c) What is Session Management in servlet? Write a servlet application that 07
+demonstrates the use of cookie.
+Q.4 (a) What is difference between JSTL tag <c:import> and <jsp:include> action tag? 03
+(b) Explain any four JSTL function tags with example. 04
+(c) Explain the JSF request processing life cycle. 07
+OR
+Q.4 (a) What is faces-config.xml? Explain it with code. 03
+(b) List the JSF standard validator tags and explain any three in detail. 04
+(c) Write a JSP application for student registration application using database 07
+connectivity.
+1 of 2
+List the Hibernate annotations and explain any two Hibernate annotations in
+Q.5 (a) 03
+detail.
+(b) What is ORM? Explain object/relational mappings in hibernate. 04
+(c) Explain the architecture of Spring web MVC. 07
+OR
+Q.5 (a) Compare Hibernate and JDBC. 03
+(b) Explain Spring bean life cycle. 04
+(c) Explain Hibernate Architecture. 07
+*************
+2 of 2
+Enrolment No./Seat No_______________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE- SEMESTER–VI (NEW) EXAMINATION – WINTER 2024
+S ubject Code:3160707 Date:05-12-2024
+Subject Name: Advanced Java Programming
+Time:02:30 PM TO 05:00 PM Total Marks:70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+Q.1 (a) 1) What is the purpose of the URL class in Java? 03
+2) List out the important methods of HttpServletResponse.
+3) What are the JSP action tags?
+(b) 1) What are the advantages of Hibernate over JDBC? 04
+2) What are the three types of text field’s tags provided by JSF?
+(c) What is JDBC driver? Explain its role and compare various JDBC drivers. 07
+Q.2 (a) What are the differences between a TCP socket and UDP socket? How are they 03
+created in Java?
+(b) Demonstrate the use of ServletConfig and ServletContext. 04
+(c) How do you handle multiple clients concurrently in socket programming? Explain 07
+with example.
+OR
+(c) What is Session? Compare different session management techniques. 07
+Q.3 (a) What is the use of PreparedStatement? How will you use it? 03
+(b) What is filter? How will you configure filter using deployment descriptor? 04
+(c) What is Java Bean? Demonstrate the use of JSP bean in web application. 07
+OR
+Q.3 (a) What is the use of CallableStatement? How will you use it? 03
+(b) What is FilterConfig? How will you use it? 04
+(c) What is JSTL? Explain the core tags of the SQL tag library. 07
+Q.4 (a) What are the benefits of using JSF Framework? 03
+(b) How will you use validator tags in JSF? 04
+(c) What are the cookies? Demonstrate the use of cookies in servlet for session 07
+management.
+OR
+Q.4 (a) Explain the use of RequestDispatcher in servlet. 03
+(b) Write a code snippet to show the use of JSF action event. 04
+(c) Explain JSP inbuilt objects with their use in application. 07
+Q.5 (a) What is the advantage of using Spring Framework? 03
+(b) What do you understand by Dependency Injection? How do we implement it using 04
+Spring Framework?
+(c) What are the different Hibernate interfaces? Explain their role in brief. 07
+OR
+Q.5 (a) What is Hibernate SessionFactory and how to configure it? 03
+(b) Show the use of some important annotations for Hibernate mapping. 04
+(c) Explain the flow of Spring Web MVC. 07
+*************
+1
+Enrolment No./Seat No_______________
+GUJARAT TECHNOLOGICAL UNIVERSITY
+BE- SEMESTER–VI EXAMINATION – WINTER 2025
+S ubject Code: 3160707 Date: 25-11-2025
+Subject Name: Advanced Java Programming
+Time: 02:30 PM TO 05:00 PM Total Marks: 70
+I nstructions:
+1. Attempt all questions.
+2. Make suitable assumptions wherever necessary.
+3. Figures to the right indicate full marks.
+4. Simple and non-programmable scientific calculators are allowed.
+MARKS
+Q.1 (a) Describe the concept of JDBC. 03
+(b) Write a Web application using servlet to find whether entered number is 04
+Prime or not.
+(c) List the different types of JDBC drivers and explain type3 driver with its 07
+advantages and disadvantages.
+Q.2 (a) What are the components of URL? Describe the use of URL class with an 03
+example.
+(b) Explain CallableStatement with example. 04
+(c) Write a client server program using TCP where client sends two numbers 07
+and server responds with the sum of them.
+OR
+(c) Write a client server program using TCP where client send number and 07
+server respond reverse of given number.
+Q.3 (a) What is session? List the different ways to manage the session. 03
+(b) Disuss servlet life cycle methods. 04
+(c) Explain use of ServletConfig and ServletContext object with example. 07
+OR
+Q.3 (a) How MVC architecture is better than conventional approach? 03
+(b) List and Explain various stages of JSP life cycle. 04
+(c) Write a Web application using servlet to find the sum of all the digits of an 07
+input integer.
+Q.4 (a) Define the init() method of a servlet. 03
+(b) Write a servlet to display the name and age of a person received as 04
+parameters.
+(c) List out JSP Action Tags and explain it. 07
+OR
+Q.4 (a) How the GET method different from the POST method? 03
+(b) What is filter? List out the application of the filter. 04
+(c) Write a Web Application using JSP to get an integer N (where N>0) and 07
+display all the prime number up to N.
+Q.5 (a) Discuss JSP Exception Handling. 03
+(b) List out JSF HTML tags and explain any two. 04
+(c) Draw the Hibernate Architecture diagram and explain each part in brief. 07
+1
+OR
+Q.5 (a) Explain any three Spring form tags with example. 03
+(b) What is JSF? List and explain its features. 04
+(c) Explain the steps to develop the Hibernate web application. 07
+*************
+2

@@ -1,0 +1,225 @@
+1. What do you mean by MVC architecture? Explain its role in modern applications with its advantages.
+2. What is Servlet? Explain the life cycle methods of it.
+3. Explain the use of PreparedStatement with appropriate example.
+4. Compare Socket with ServerSocket.
+5. Compare the types of JDBC drivers?
+6. Explain JSP inbuilt objects with their use in application.
+7. Write a java program where client sends a string as a message and sever counts the characters in the received message from client. Server sends this value back to the client. Server should be able to serve multiple clients simultaneously.
+8. What is a session? List out various session management techniques.
+9. Explain the purpose of RequestDispatcher using the methods forward () and include ().
+10. What are cookies? Demonstrate the use of cookies in servlet.
+11. Which action tags are used to access the JavaBeans from a JSP page?
+12. What is Expression Language EL in JSP explain with suitable example program?
+13. What is session? Demonstrate the use of Session in JSP.
+14. What is JSF? List and explain its features.
+15. What is JSTL? Explain the core tags of the SQL tag library.
+16. Discuss various stages of JSP life cycle.
+17. What is a custom tag? Explain the life cycle of tag handler.
+18. What is filter? Explain the configuration of filter using deployment descriptor.
+19. Discuss JSF life cycle phases.
+20. What is hibernate? What are the benefits of using it?
+21. What is HQL? How does it different from SQL? List its advantages.
+22. Explain the Spring Web MVC framework controllers
+23. What are the different bean scopes in spring?
+24. What is Spring Bean? How can you create bean in Spring boot?
+25. What is OR mapping? Explain the components of hibernate.cfg.xml file.
+26. Demonstrate the use of ResultSetMetadata.
+27. Implement the client server program using UDP Sockets. Client will request to download the file from server and server will send it to client.
+28. What do you mean by session tracking? Discuss different session tracking t echniques.
+29. Compare ServerSocket with Socket.
+30. Differentiate ServletConfig and ServletContext.
+31. Demonstrate the use of ServletRequestDispacher and its methods include and forward.
+32. Demonstrate the use of JSP action tags include and forward.
+33. Write a code snippet to show the use of PreparedStatement.
+34. What is filter? How will you configure filter using deployment descriptor?
+35. Develop a web application as following to demonstrate the use of <jsp:useBean>. 1) Create a Java Bean named Student with attributes name and age. 2) Create a web page to set the properties of Student using <jsp:useBean>. 3) Create a web page to display the properties of Student using <jsp:useBean>.
+36. What is FilterConfig? How will you use it?
+37. Write a code snippet to explain the use of CallableStatement.
+38. Develop a web application as following using JSP. 1) Create a web page (HTML) to submit the registration detail (Name, email and contact number) of user to jsp page. 2) Create a jsp page to enter the registration detail in the table of database. 3) Create a jsp page to display the list of all registered users.
+39. What is EL? Write a code snippet to show the use of method expressions in JSP page.
+40. Create a custom tag to print current date and time in JSP page.
+41. Discuss JSF request processing life cycle.
+42. Write a code snippet to show the use of JSF action event.
+43. Create a JSF custom convertor and use it in JSP page.
+44. Discuss the tags of JSTL SQL tag library.
+45. Explain the role of IoC container in Spring.
+46. Explain AOP concepts of Spring.
+47. Discuss Hibernate architecture in detail.
+48. What is Hibernate? What are the features of it?
+49. Explain OR mapping using hibernate mapping file.
+50. Discuss Spring framework architecture in detail. 1 MARKS
+51. Explain URL and URLConnection class with example.
+52. Explain Statement and PreparedStatement with example.
+53. What is Request Dispatcher? What is the difference between Request dispatcher’s forward() and include() method? Explain it in detail with program.
+54. What is Deployment descriptor (web.xml) in servlet? Explain with code.
+55. What is JDBC? Explain the types of JDBC drivers.
+56. Write a client-server program using TCP/UDP sockets to echo the message send by the client.
+57. Write a TCP program in which client sends string from its standard input to the server. The server reads the string, converts the string into upper case and sends back to client
+58. Explain difference between ServletConfig and ServletContext object
+59. Explain JSP life cycle phases.
+60. What is CallableStatement? Explain how to use it to call a stored procedure with proper example.
+61. Compare JSP and Servlet.
+62. Explain Servlet Life Cycle with example and demonstrate every state in detail.
+63. Write a Login servlet. Take input username and password from html file login.html and authenticate the user. Write the web.xml.
+64. Explain any three JSTL Core tags.
+65. What is Filter? Explain Filter API.
+66. What is session? List and explain different ways to manage the session.
+67. What is difference between include directive and jsp:include action tag?
+68. What is HQL? Write difference between HQL and SQL.
+69. Draw the JSF request processing life cycle and briefly give the function of each phase.
+70. What is ORM? Explain object/relational mappings in hibernate.
+71. What is the JSF facelets? Explain any two facelets tags.
+72. Explain architecture of Spring MVC Framework.
+73. What is Dependency Injection?
+74. List the JSF validation tags and explain any two.
+75. Explain Hibernate architecture in detail. MARKS
+76. Discuss the use of execute (), executeUpdate () and executeQuery () methods.
+77. Explain the following classes with their use. I) URLConnection class II) DatagramSocket class III) DatagramPacket class IV) ServerSocket class
+78. Design a form to input details of an employee and submit the data to a servlet. Write code for servlet that will save the entered details as a new record in database table Employee with fields (EmpId, EName, Email, Age).
+79. Compare JSP and Servlet.
+80. Explain various Session tracking mechanisms in servlet with example.
+81. What is JDBC? List the different types of JDBC drivers. Compare the various driver types for their advantages and disadvantages.
+82. What is filter? What is its use? List different filter interfaces with their important methods.
+83. What is Servlet? List and explain various stages of Servlet life cycle.
+84. List JSP implicit objects and explain any two in detail.
+85. Explain JSP page directives with example.
+86. Explain the usage of InetAddress class.
+87. Explain JSP life cycle phases.
+88. List and Explain JSP Action Tags with example.
+89. What is the JSF facelets? Explain any two facelets tags.
+90. Briefly explain JSF Converter tags?
+91. What is Hibernate? List Advantages of Hibernate over JDBC
+92. Write a servlet that redirect requests alternatively to JSP pages named odd and even
+93. What is HQL? Write difference between HQL and SQL.
+94. What is JSF tag library? Explain any four-html tag.
+95. What is Request Dispatcher? What is the difference between Request dispatcher’s forward () and include () method?
+96. Briefly explain spring bean life cycle.
+97. What is MVC architecture? Explain Spring architecture with neat sketch.
+98. What is difference between statement and prepared statement interface.
+99. Draw and explain the architecture of Hibernate.
+100. What is ORM? Explain object/relational mappings in hibernate. MARKS
+101. Explain the usage of InetAddress class.
+102. Explain the use of PreparedStatement and CallableStatement with example.
+103. Explain JSP page directives with example.
+104. Differentiate HTTP Get and Post methods.
+105. Explain any four implicit objects of JSP.
+106. Write a program in which client sends string from its standard input to the server. The server reads the string, converts the string into upper case and sends back to client. Use connection-oriented communication.
+107. Write a JDBC program for banking application in which consider bank table with attributes AccountNo, CustomerName, Phone and Address, and perform followings: 1. Insert two records using prepared statement. 2. Display all the records.
+108. Discuss the use of execute(), executeUpdate() and executeQuery() methods.
+109. Differentiate ServletConfig and ServletContext objects.
+110. Write a servlet code which reads the student details from web page and stores it in database.
+111. What is Filter? List the applications of filter.
+112. Discuss Servlet life cycle methods. Explain role of web container.
+113. What is Request Dispatcher? What is the difference between RequestDispatcher’s forward() and include() method? Explain it in detail with program.
+114. What is difference between include directive and jsp:include action tag?
+115. Explain any four JSTL core tags.
+116. Explain the JSF request processing life cycle.
+117. What is the JSF facelets? Explain any two facelets tags.
+118. List the JSF standard converter tags and explain any three in detail.
+119. Write a JSP application for login module with reset password feature using database connectivity.
+120. What is dependency injection? Explain in detail.
+121. What is HQL? Write difference between HQL and SQL.
+122. Explain Hibernate Architecture. 1/
+123. Explain the features of Spring web MVC.
+124. What is ORM? Explain object/relational mappings in hibernate.
+125. Explain architecture of Spring MVC Framework. /
+126. 1) How do you get the IP address of a machine from its hostname? 2) List out the important methods of HttpServletResponse. 3) What are the attributes for the JSP page directive?
+127. 1) What is the function of a SessionFactory object? How will you obtain such an object? 2) How can you apply JSF Input Validation using input validators?
+128. What do you mean by session tracking? What are the session tracking techniques? Demonstrate any of them.
+129. What are the differences between a TCP socket and UDP socket? How are they created in Java?
+130. Differentiate ServletConfig and ServletContext.
+131. What is connection URL? How do you make a database connection? Explain various ways to make the database connection using JDBC code snippets.
+132. What is JDBC driver? Explain its role and compare various JDBC drivers.
+133. What is the use of PreparedStatement? How will you use it?
+134. What is filter? How will you configure filter using deployment descriptor?
+135. What are the directive tags of JSP? Write a JSP page to demonstrate the use of them.
+136. What is the use of CallableStatement? How will you use it?
+137. What is FilterConfig? How will you use it?
+138. What are the implicit objects of JSP? Write a JSP page to demonstrate the use them.
+139. What is EL? Write a code snippet to show the use of method expressions in JSF page.
+140. How will you use <h:commandButton> and <h:dataTable>?
+141. Develop a web application as following to demonstrate the use of <jsp:useBean>.  Create a Java Bean named Employee with attributes name and age.  Create a web page to set the properties of Employee using <jsp:useBean>.  Create a web page to display the properties of Employee using <jsp:useBean>.
+142. What is JSTL? Write a code snippet to show the use of flow control tags.
+143. Write a code snippet to show the use of JSF action event.
+144. Develop a web application as following to demonstrate the use of JSTL SQL tag library.  Create a web page to store the registration detail (Name, email and contact number) of user in the database.  Create a web page for user to update registration detail in the database.  Create a web page to display the list of all registered users.
+145. What is Spring AOP? What are Join points and Point cuts?
+146. What is dependency Injection? What is the role IoC container in Spring?
+147. What are the different Hibernate interfaces? Explain their role in brief.
+148. What is Hibernate? What are the features of it?
+149. What is OR mapping? How will you configure hibernate mapping file to map a table and its columns from a given database?
+150. What are the advantages of Spring MVC? Explain the flow of Spring Web MVC.
+151. Explain the usage of Socket class with example.
+152. Differentiate Statement and PreparedStatement.
+153. Explain JSP Action tags with example.
+154. What is HTTP? Explain any two HTTP request methods in detail.
+155. Explain scripting elements of JSP.
+156. Write a program in which client sends string from its standard input to the server. The server reads the string, finds number of words, characters and digits of received string and sends result back to client. Use connection-oriented communication.
+157. Write a JDBC Program for Employee Management application in which Consider Employee table with attributes Emp_ID, EmpName, Phone and Address, and perform followings: i) Insert multiple records using prepared statement. ii) Display all the records in reverse order.
+158. Discuss the use of CallableStatement.
+159. Differentiate attributes and parameters of servlet.
+160. Write a servlet code for login application using database connectivity.
+161. Explain the lifecycle of filter.
+162. Compare JSP with Servlet.
+163. What is Session Management in servlet? Write a servlet application that demonstrates the use of cookie.
+164. What is difference between JSTL tag <c:import> and <jsp:include> action tag?
+165. Explain any four JSTL function tags with example.
+166. Explain the JSF request processing life cycle.
+167. What is faces-config.xml? Explain it with code.
+168. List the JSF standard validator tags and explain any three in detail.
+169. Write a JSP application for student registration application using database connectivity. 1 of 2 List the Hibernate annotations and explain any two Hibernate annotations in
+170. 03 detail.
+171. What is ORM? Explain object/relational mappings in hibernate.
+172. Explain the architecture of Spring web MVC.
+173. Compare Hibernate and JDBC.
+174. Explain Spring bean life cycle.
+175. Explain Hibernate Architecture. of
+176. 1) What is the purpose of the URL class in Java? 2) List out the important methods of HttpServletResponse. 3) What are the JSP action tags?
+177. 1) What are the advantages of Hibernate over JDBC? 2) What are the three types of text field’s tags provided by JSF?
+178. What is JDBC driver? Explain its role and compare various JDBC drivers.
+179. What are the differences between a TCP socket and UDP socket? How are they created in Java?
+180. Demonstrate the use of ServletConfig and ServletContext.
+181. How do you handle multiple clients concurrently in socket programming? Explain with example.
+182. What is Session? Compare different session management techniques.
+183. What is the use of PreparedStatement? How will you use it?
+184. What is filter? How will you configure filter using deployment descriptor?
+185. What is Java Bean? Demonstrate the use of JSP bean in web application.
+186. What is the use of CallableStatement? How will you use it?
+187. What is FilterConfig? How will you use it?
+188. What is JSTL? Explain the core tags of the SQL tag library.
+189. What are the benefits of using JSF Framework?
+190. How will you use validator tags in JSF?
+191. What are the cookies? Demonstrate the use of cookies in servlet for session management.
+192. Explain the use of RequestDispatcher in servlet.
+193. Write a code snippet to show the use of JSF action event.
+194. Explain JSP inbuilt objects with their use in application.
+195. What is the advantage of using Spring Framework?
+196. What do you understand by Dependency Injection? How do we implement it using Spring Framework?
+197. What are the different Hibernate interfaces? Explain their role in brief.
+198. What is Hibernate SessionFactory and how to configure it?
+199. Show the use of some important annotations for Hibernate mapping.
+200. Explain the flow of Spring Web MVC. MARKS
+201. Describe the concept of JDBC.
+202. Write a Web application using servlet to find whether entered number is Prime or not.
+203. List the different types of JDBC drivers and explain type3 driver with its advantages and disadvantages.
+204. What are the components of URL? Describe the use of URL class with an example.
+205. Explain CallableStatement with example.
+206. Write a client server program using TCP where client sends two numbers and server responds with the sum of them.
+        207. Write a client server program using TCP where client send number and server respond reverse of given number.
+208. What is session? List the different ways to manage the session.
+209. Disuss servlet life cycle methods.
+210. Explain use of ServletConfig and ServletContext object with example.
+211. How MVC architecture is better than conventional approach?
+212. List and Explain various stages of JSP life cycle.
+213. Write a Web application using servlet to find the sum of all the digits of an input integer.
+214. Define the init() method of a servlet.
+215. Write a servlet to display the name and age of a person received as parameters.
+216. List out JSP Action Tags and explain it.
+217. How the GET method different from the POST method?
+218. What is filter? List out the application of the filter.
+219. Write a Web Application using JSP to get an integer N (where N>0) and display all the prime number up to N.
+220. Discuss JSP Exception Handling.
+221. List out JSF HTML tags and explain any two.
+222. Draw the Hibernate Architecture diagram and explain each part in brief.
+223. Explain any three Spring form tags with example.
+224. What is JSF? List and explain its features.
+225. Explain the steps to develop the Hibernate web application.
